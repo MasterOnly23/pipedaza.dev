@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="Fichas de dominó sobre una mesa verde">
+  <defs>
+    <linearGradient id="felt" x2="1" y2="1"><stop stop-color="#205b50"/><stop offset="1" stop-color="#10352f"/></linearGradient>
+    <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#ffe5a7"/><stop offset="1" stop-color="#e7a74e"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="7" dy="12" stdDeviation="8" flood-color="#071b17" flood-opacity=".65"/></filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H24V24" fill="none" stroke="#a8d9be" stroke-opacity=".07"/></pattern>
+  </defs>
+  <path fill="url(#felt)" d="M0 0h720v480H0z"/><path fill="url(#grid)" d="M0 0h720v480H0z"/>
+  <g stroke="#88b5a1" stroke-opacity=".22" fill="none"><path d="M36 36h648v408H36z"/><circle cx="360" cy="240" r="162"/><circle cx="360" cy="240" r="174"/></g>
+  <g fill="url(#tile)" stroke="#694422" stroke-width="2" filter="url(#shadow)">
+    <g transform="translate(171 142) rotate(-19 44 91)"><rect width="88" height="182" rx="12"/><path d="M8 91h72" fill="none"/><g fill="#17362e" stroke="none"><circle cx="25" cy="27" r="7"/><circle cx="63" cy="65" r="7"/><circle cx="25" cy="115" r="7"/><circle cx="63" cy="115" r="7"/><circle cx="44" cy="136" r="7"/><circle cx="25" cy="157" r="7"/><circle cx="63" cy="157" r="7"/></g></g>
+    <g transform="translate(314 112) rotate(12 44 91)"><rect width="88" height="182" rx="12"/><path d="M8 91h72" fill="none"/><g fill="#17362e" stroke="none"><circle cx="25" cy="25" r="7"/><circle cx="63" cy="25" r="7"/><circle cx="25" cy="65" r="7"/><circle cx="63" cy="65" r="7"/><circle cx="44" cy="136" r="7"/></g></g>
+    <g transform="translate(456 186) rotate(65 44 91)"><rect width="88" height="182" rx="12"/><path d="M8 91h72" fill="none"/><g fill="#17362e" stroke="none"><circle cx="44" cy="46" r="7"/><circle cx="25" cy="114" r="7"/><circle cx="63" cy="114" r="7"/><circle cx="25" cy="158" r="7"/><circle cx="63" cy="158" r="7"/></g></g>
+  </g>
+</svg>

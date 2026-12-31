@@ -19,6 +19,7 @@ const TOPIC_LABELS: Record<KnowledgeTopic["id"], string> = {
   stack: "stack",
   partyup: "PartyUp",
   zentrastock: "ZentraStock",
+  dominoguajiro: "Dominó Guajiro",
   kustral: "Kustral Finanzas",
   contact: "contacto",
 };
@@ -29,6 +30,7 @@ const TOPIC_LABELS_EN: Record<KnowledgeTopic["id"], string> = {
   stack: "stack",
   partyup: "PartyUp",
   zentrastock: "ZentraStock",
+  dominoguajiro: "Domino Guajiro",
   kustral: "Kustral Finanzas",
   contact: "contact",
 };
@@ -250,6 +252,7 @@ export function findDeterministicResponse(
   if (!DETERMINISTIC_WORK_PATTERN.test(normalized)) return null;
 
   const topics = selectTopics(question);
+  if (topics.some((topic) => ["partyup", "zentrastock", "dominoguajiro", "kustral"].includes(topic.id))) return null;
   if (!topics.some((topic) => topic.id === "work")) return null;
 
   const workTopic = knowledge.find((topic) => topic.id === "work");

@@ -4,6 +4,7 @@ import { ownerContext } from "./owner-context";
 export const allowedLinks = new Map<string, string>([
   ["partyup", "https://partyup.pipedaza.dev/"],
   ["zentrastock", "https://zentrastock.pipedaza.dev/"],
+  ["dominoguajiro", "https://dominoguajiro.pipedaza.dev/"],
   ["github", "https://github.com/MasterOnly23?tab=repositories"],
   ["email", "mailto:pipedaza.dev@gmail.com"],
 ]);
@@ -110,22 +111,22 @@ export const knowledge: KnowledgeTopic[] = [
       ...ownerContext.work.keywords,
     ],
     facts: [
-      "Sus proyectos destacados incluyen ZentraStock, PartyUp y Kustral Finanzas. ZentraStock tiene una demo pública, PartyUp está en desarrollo y Kustral Finanzas es un proyecto privado en producción sin acceso público.",
+      "Sus proyectos destacados incluyen ZentraStock, PartyUp, Dominó Guajiro y Kustral Finanzas. Dominó Guajiro es un juego multijugador con práctica y clasificación. Kustral Finanzas es privado.",
       "Desarrolla aplicaciones web, herramientas internas, automatizaciones y productos propios.",
       "Su enfoque público combina entender el problema, construir el sistema y cuidar la experiencia de uso.",
       ...ownerContext.work.facts,
     ],
     factsEn: [
-      "His featured projects include ZentraStock, PartyUp, and Kustral Finanzas. ZentraStock has a public demo, PartyUp is in development, and Kustral Finanzas is a private production project without public access.",
+      "His featured projects include ZentraStock, PartyUp, Dominó Guajiro, and Kustral Finanzas. Dominó Guajiro is a multiplayer game with practice and rankings. Kustral Finanzas is private.",
       "He develops web applications, internal tools, automations, and personal products.",
       "His public approach combines understanding the problem, building the system, and caring about the user experience.",
       ...ownerContext.work.factsEn,
     ],
     quickQuestions: ["¿Qué construye Juan Felipe?"],
     deterministicAnswer:
-      "Sus proyectos destacados incluyen ZentraStock, PartyUp y Kustral Finanzas. Además desarrolla aplicaciones web, herramientas internas, automatizaciones y productos propios.",
+      "Sus proyectos destacados incluyen ZentraStock, PartyUp, Dominó Guajiro y Kustral Finanzas. Además desarrolla aplicaciones web, herramientas internas, automatizaciones y productos propios.",
     deterministicAnswerEn:
-      "His featured projects include ZentraStock, PartyUp, and Kustral Finanzas. He also develops web applications, internal tools, automations, and personal products.",
+      "His featured projects include ZentraStock, PartyUp, Dominó Guajiro, and Kustral Finanzas. He also develops web applications, internal tools, automations, and personal products.",
   },
   {
     id: "stack",
@@ -226,6 +227,16 @@ export const knowledge: KnowledgeTopic[] = [
     links: [
       { label: "Abrir ZentraStock", url: allowedUrl("zentrastock") },
     ],
+  },
+  {
+    id: "dominoguajiro",
+    keywords: [...ownerContext.dominoguajiro.keywords],
+    facts: ownerContext.dominoguajiro.facts,
+    factsEn: ownerContext.dominoguajiro.factsEn,
+    quickQuestions: ["¿Qué es Dominó Guajiro?"],
+    deterministicAnswer: ownerContext.dominoguajiro.facts.join(" "),
+    deterministicAnswerEn: ownerContext.dominoguajiro.factsEn.join(" "),
+    links: [{ label: "Abrir Dominó Guajiro", url: allowedUrl("dominoguajiro") }],
   },
   {
     id: "kustral",
