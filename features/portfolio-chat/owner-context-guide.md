@@ -56,7 +56,7 @@ factsEn: [
 
 Tecnologías, herramientas o prácticas que quieras declarar públicamente. Añade también una `keyword` si el término no existe todavía en el stack base.
 
-### `partyup`, `zentrastock` y `kustral`
+### `partyup`, `zentrastock`, `dominoguajiro` y `kustral`
 
 Características públicas, objetivo del producto, estado general o decisiones técnicas que puedas compartir. Mantén cada proyecto en su propia sección.
 

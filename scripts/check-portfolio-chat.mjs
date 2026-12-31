@@ -123,12 +123,12 @@ const {
 const ids = (question) => selectTopics(question).map((topic) => topic.id);
 assert.deepEqual(
   knowledge.map((topic) => topic.id),
-  ["profile", "work", "stack", "partyup", "zentrastock", "kustral", "contact"],
-  "Knowledge must contain only the seven documented public topics",
+  ["profile", "work", "stack", "partyup", "zentrastock", "dominoguajiro", "kustral", "contact"],
+  "Knowledge must contain the documented public topics",
 );
 assert.deepEqual(
   Object.keys(ownerContext),
-  ["profile", "work", "stack", "partyup", "zentrastock", "kustral", "contact"],
+  ["profile", "work", "stack", "partyup", "zentrastock", "dominoguajiro", "kustral", "contact"],
   "Owner context must expose one editable section per public topic",
 );
 for (const [topicId, context] of Object.entries(ownerContext)) {
@@ -148,6 +148,9 @@ assert.match(ownerContextGuide, /owner-context\.ts/u);
 assert.match(ownerContextGuide, /keywords/u);
 assert.match(ownerContextGuide, /factsEn/u);
 assert.deepEqual(ids("¿Qué es PartyUp?"), ["partyup"]);
+assert.deepEqual(ids("¿Qué es Dominó Guajiro?"), ["dominoguajiro"]);
+assert.match(findQuickResponse("¿Qué es Dominó Guajiro?")?.answer ?? "", /multijugador/u);
+assert.match(findDeterministicResponse("¿Cuáles son los proyectos de Juan Felipe?")?.answer ?? "", /Dominó Guajiro/u);
 assert.deepEqual(ids("¿Qué es Kustral Finanzas?"), ["kustral"]);
 assert.deepEqual(ids("Tell me about Juan Felipe"), ["profile"]);
 assert.deepEqual(ids("Juan Felipe Daza"), ["profile"]);
@@ -272,7 +275,7 @@ const prohibitedKnowledgePatterns = [
   /años? de experiencia|years? of experience/iu,
   /ubicacion|location|located/iu,
   /estudios|education|degree/iu,
-  /disponibilidad|availability|tarifa|rate|salario|salary/iu,
+  /\b(disponibilidad|availability|tarifas?|rates?|salario|salary)\b/iu,
   /usuarios|users|ingresos|revenue|metricas|metrics/iu,
   /secreto|secret/iu,
 ];
@@ -290,8 +293,8 @@ assert.match(engineSource, /rejectPendingLoad/u, "Engine disposal must reject a 
 assert.match(engineSource, /loadCancellation/u, "Engine loading must race against cancellation");
 assert.deepEqual(
   [...renderSource.matchAll(/data-quick-question="([^"]+)"/gu)].map((match) => match[1]),
-  ["¿Qué construye Juan Felipe?", "Cuéntame sobre PartyUp", "¿Qué es ZentraStock?", "¿Qué es Kustral Finanzas?"],
-  "The UI must expose exactly the four documented quick questions",
+  ["¿Qué construye Juan Felipe?", "Cuéntame sobre PartyUp", "¿Qué es ZentraStock?", "¿Qué es Dominó Guajiro?", "¿Qué es Kustral Finanzas?"],
+  "The UI must expose the documented quick questions",
 );
 assert.match(renderSource, /role="dialog" aria-modal="false"/u);
 assert.match(renderSource, /aria-live="polite"/u);

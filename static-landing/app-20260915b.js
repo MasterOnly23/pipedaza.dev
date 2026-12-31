@@ -1,4 +1,4 @@
-import { projects } from "./projects-20260915b.js";
+import { projects } from "./projects-20260915b.js?v=domino-guajiro";
 
 const projectMarker = (project) => project.private
   ? `<span class="project-private-mark">Private / client work</span>`

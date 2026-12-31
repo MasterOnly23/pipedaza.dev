@@ -36,4 +36,16 @@ export const projects = [
     imageAlt: "Pantalla móvil de PartyUp para publicar una nueva party",
     imageShape: "mobile",
   },
+  {
+    name: "Dominó Guajiro",
+    eyebrow: "Gaming / Multiplayer",
+    description: "Juego de dominó doble seis para 2, 3 o 4 personas, con salas multijugador, práctica guiada, rivales estratégicos y clasificación por modalidad.",
+    stack: ["TypeScript", "React", "Node.js", "Fastify", "Socket.IO", "PostgreSQL"],
+    url: "https://dominoguajiro.pipedaza.dev/",
+    status: "En desarrollo",
+    accent: "blue",
+    index: "04",
+    image: "/assets/domino-guajiro.svg",
+    imageAlt: "Ilustración de fichas de dominó sobre una mesa verde",
+  },
 ];
