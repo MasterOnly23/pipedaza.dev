@@ -51,6 +51,19 @@ export const ownerContext: Record<TopicId, OwnerContextEntry> = {
     facts: [],
     factsEn: [],
   },
+  dominoguajiro: {
+    keywords: ["dominó guajiro", "domino guajiro", "dominoguajiro"],
+    facts: [
+      "Dominó Guajiro es un juego de dominó doble seis para 2, 3 o 4 personas, con partidas individuales o por parejas.",
+      "Incluye salas multijugador, práctica guiada, rivales con motor estratégico y clasificación por modalidad.",
+      "Está desarrollado con TypeScript, React, Node.js, Fastify, Socket.IO y PostgreSQL.",
+    ],
+    factsEn: [
+      "Dominó Guajiro is a double-six domino game for 2, 3 or 4 people, with individual and team modes.",
+      "It includes multiplayer rooms, guided practice, strategic computer opponents and rankings by mode.",
+      "It is built with TypeScript, React, Node.js, Fastify, Socket.IO and PostgreSQL.",
+    ],
+  },
   kustral: {
     keywords: [],
     facts: [],
